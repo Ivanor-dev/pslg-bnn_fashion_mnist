@@ -5,6 +5,9 @@ Implementação completa (treino em PyTorch/Colab, exportação C, firmware *bar
 > **Projeto Acadêmico — Deep Learning (UFPB • 2026.2)**  
 > **Grupo:** Ivanor Meira • João Victor Dantas • Rafael Henrique
 
+> **Slide:** https://docs.google.com/presentation/d/1ViGdyn-WYiyDkz4GeYys_wIC9fG0JwqfxXNVCBbWuq0/edit?usp=sharing
+
+> **Colab:** https://colab.research.google.com/drive/14_yPCixaTR-q3seqYs_L70l-IzDYe2zs?usp=sharing
 ---
 
 ## 1. Motivação: Por que Pixel-Streaming em vez de Convolução?
